@@ -1,0 +1,69 @@
+body {
+  background-color: #1b1530;  
+  font-family: Arial, sans-serif;
+}
+
+.main-box {
+  background-color: white;
+  max-width: 1000px;
+  min-height: 500px;
+}
+
+.add-box {
+  background-color: #7c3aed;  
+}
+
+.add-box input {
+  background-color: #a78bfa;
+  border: none;
+  height: 55px;
+  color: white;
+  font-size: 20px;
+}
+
+.add-box input::placeholder {
+  color: #ede9fe;
+}
+
+.add-btn {
+  background-color: white;
+  color: #7c3aed;
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 40px;
+  line-height: 1;
+}
+
+.add-btn:hover {
+  background-color: #fde68a;
+}
+
+.tasks-box {
+  background-color: #e5e5e5;
+}
+
+.task-item {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.empty {
+  color: gray;
+  font-size: 28px;
+  cursor: default;
+}
+
+.selected {
+  background-color: #fde68a;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+  background-color: #d1fae5;
+}

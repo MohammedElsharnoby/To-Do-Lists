@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To Do List</title>
+
+  <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="./bootstrap-5.3.9-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1 class="text-center text-white fw-bold my-5">To Do List</h1>
+
+    <div class="main-box mx-auto p-4">
+
+      <div class="add-box d-flex align-items-center p-3">
+        <input type="text" id="taskInput" class="form-control me-3" placeholder="Write a task...">
+        <button id="addBtn" class="add-btn">+</button>
+      </div>
+
+      <div class="tasks-box p-3" id="tasksList">
+        <div class="task-item empty">No Tasks To Show</div>
+      </div>
+
+      <div class="text-end mt-4">
+        <button id="finishBtn" class="btn btn-info text-white fw-bold">Finish</button>
+        <button id="deleteBtn" class="btn btn-danger fw-bold">Delete</button>
+      </div>
+
+      <div class="d-flex justify-content-between mt-3 fw-bold">
+        <div>Tasks <span class="badge bg-warning text-dark" id="tasksCount">0</span></div>
+        <div>Completed <span class="badge bg-success" id="completedCount">0</span></div>
+      </div>
+
+    </div>
+  </div>
+  <script src="./bootstrap-5.3.9-dist/js/bootstrap.min.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
